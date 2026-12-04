@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+<img src="cecytem.jpg">
+        <header>
+            <h1>Reportes Escolares</h1>
+            <p>Sistema de registro de reportes</p>
+            <p>Nuestro objetivo principal con esta pagina es dar a conocer
+                nuestras inconformidades con algunas actitudes vividas en la escuela
+            </p>
+        </header>
+
+        <div class="formulario">
+
+            <h2>Registrar reporte</h2>
+            <label>Nombre del alumno:</label>
+            <input type="text" id="nombre" placeholder="Nombre completo">
+            <label>Grupo:</label>
+            <input type="text" id="grupo" placeholder="Ejemplo: 202">
+            <label>Situación:</label>
+            <textarea id="situacion" placeholder="Describe la situación"></textarea>
+            <button onclick="enviarReporte()">Enviar reporte</button>
+
+        </div>
+        <div id="resultado"></div>
+        <footer>
+            <p>Control de reportes escolares</p>
+        </footer>
+    </div>
+ <div class="center-align section">
+            <a href="info.html" class="btn waves-effect waves-light purple lighten-3">
+                Inicio
+            </a>
+    <script src="script.js"></script>
+
+</body>
+</html>

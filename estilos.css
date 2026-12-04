@@ -1,0 +1,16 @@
+body{
+    background-color: rgb(191, 249, 244);
+    text-align: center;
+}
+h1{
+    color: #1927b9;
+}
+h2{
+    color: #6652d6;
+}
+img{
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom:10px ;
+}
